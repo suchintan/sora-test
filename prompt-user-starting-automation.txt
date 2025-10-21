@@ -1,0 +1,11 @@
+YOU ARE HELPING US MAKE A LAUNCH VIDEO HIGHLIGHTING A NEW CODE GEN FEATURE
+
+Limit your scope to the following things:
+1. This website pops up
+2. User types in this prompt into the text box "Generate an SS4 for me with the following information: {{ ein_info }}"
+3. User clicks "Run"
+
+
+Make sure you are grounded with the screenshot sent to you
+
+Don't render any actions except for the 3 prescribed for you above
